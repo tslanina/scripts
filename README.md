@@ -14,3 +14,5 @@ Various (python) scripts
 - rename.py - scans files (with given extension) in current directory, detect non-ascii names and rename them
 
 - renamer.py - renames and sanitizes filenames with a given extension in the current directory (uses hardcoded list of valid characters)
+
+- updater.py - moves top-level files to _dupes if their CRC32 matches any file found in subdirectories
