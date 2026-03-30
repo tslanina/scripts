@@ -1,7 +1,7 @@
 import os
 import sys
 
-base = " abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890()[]!_-"
+base = " abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890()[]!_-."
 
 def normalize_filename(filename, base):
     name, ext = os.path.splitext(filename)
