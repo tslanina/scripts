@@ -21,7 +21,14 @@ def main():
         target_path = os.path.join(current_dir, target_folder)
         os.makedirs(target_path, exist_ok=True)
 
-        shutil.move(filepath, os.path.join(target_path, filename))
+        target_file_path = os.path.join(target_path, filename)
+
+        if os.path.exists(target_file_path):
+            print(f"SKIPPED: '{filename}' already exists in '{target_folder}'")
+            continue
+
+        print(f"MOVING: '{filename}' -> '{target_folder}'")
+        shutil.move(filepath, target_file_path)
 
 if __name__ == '__main__':
     main()
