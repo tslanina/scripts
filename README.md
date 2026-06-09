@@ -16,3 +16,5 @@ Various (python) scripts
 - renamer.py - renames and sanitizes filenames with a given extension in the current directory (uses hardcoded list of valid characters)
 
 - updater.py - moves top-level files to _dupes if their CRC32 matches any file found in subdirectories
+
+- scancrc32/scancrc32.py - scans directories, filters files using extensions.cfg, computes CRC32 (including ZIP contents), outputs a sorted list and reports duplicate CRCs
